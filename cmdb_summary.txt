@@ -1,0 +1,520 @@
+Ironclad CMDB API Audit Report
+==============================
+URL: https://my.api.mockaroo.com/ironclad/cmdb.json
+Status: 200
+Total assets: 300
+
+=== Assets by Environment: ===
+- staging: 108
+- prod: 101
+- dev: 91
+
+=== Assets by Risk Level: ===
+- HIGH: 54
+- MEDIUM: 133
+- LOW: 113
+
+=== Internet-Exposed Assets: ===
+- db-3 | owner=HR | crit=low | env=staging
+- compute-33 | owner=Engineering | crit=high | env=dev
+- web-15 | owner=Engineering | crit=low | env=staging
+- web-15 | owner=HR | crit=high | env=staging
+- compute-9 | owner=Engineering | crit=medium | env=staging
+- eng-24 | owner=Executive Administration | crit=low | env=prod
+- web-16 | owner=IT | crit=low | env=prod
+- web-10 | owner=Finance | crit=low | env=dev
+- web-10 | owner=Executive Administration | crit=high | env=dev
+- finance-24 | owner=HR | crit=high | env=prod
+- web-15 | owner=Engineering | crit=high | env=staging
+- web-26 | owner=Finance | crit=medium | env=prod
+- eng-16 | owner=Executive Administration | crit=low | env=dev
+- finance-35 | owner=IT | crit=high | env=prod
+- eng-28 | owner=Security | crit=medium | env=staging
+- db-31 | owner=Engineering | crit=high | env=staging
+- web-48 | owner=IT | crit=low | env=staging
+- eng-22 | owner=HR | crit=high | env=prod
+- compute-50 | owner=Finance | crit=medium | env=staging
+- db-17 | owner=Engineering | crit=medium | env=staging
+- eng-33 | owner=Executive Administration | crit=high | env=dev
+- web-36 | owner=IT | crit=medium | env=dev
+- compute-43 | owner=Security | crit=medium | env=staging
+- compute-28 | owner=IT | crit=low | env=staging
+- web-39 | owner=Security | crit=low | env=dev
+- finance-41 | owner=Executive Administration | crit=high | env=dev
+- compute-12 | owner=Executive Administration | crit=high | env=staging
+- eng-15 | owner=Engineering | crit=low | env=staging
+- compute-14 | owner=HR | crit=low | env=dev
+- eng-32 | owner=Security | crit=high | env=staging
+- hr-33 | owner=Finance | crit=high | env=staging
+- web-47 | owner=IT | crit=low | env=staging
+- hr-25 | owner=Security | crit=medium | env=prod
+- eng-14 | owner=Executive Administration | crit=low | env=prod
+- db-12 | owner=Security | crit=high | env=staging
+- web-36 | owner=Finance | crit=high | env=prod
+- eng-48 | owner=Executive Administration | crit=high | env=prod
+- eng-17 | owner=Finance | crit=low | env=staging
+- web-16 | owner=Finance | crit=low | env=prod
+- hr-4 | owner=IT | crit=low | env=dev
+- compute-32 | owner=Engineering | crit=high | env=prod
+- web-28 | owner=Executive Administration | crit=low | env=prod
+- compute-36 | owner=Executive Administration | crit=medium | env=staging
+- web-26 | owner=Engineering | crit=high | env=dev
+- hr-26 | owner=Finance | crit=medium | env=prod
+- db-13 | owner=Security | crit=high | env=staging
+- eng-35 | owner=IT | crit=low | env=prod
+- finance-48 | owner=IT | crit=medium | env=staging
+- db-2 | owner=IT | crit=medium | env=staging
+- eng-34 | owner=IT | crit=medium | env=dev
+- hr-30 | owner=Finance | crit=low | env=prod
+- hr-34 | owner=Finance | crit=medium | env=staging
+- web-28 | owner=Executive Administration | crit=low | env=dev
+- finance-29 | owner=Finance | crit=medium | env=prod
+- hr-44 | owner=Engineering | crit=low | env=prod
+- db-46 | owner=Security | crit=medium | env=prod
+- eng-50 | owner=Executive Administration | crit=low | env=staging
+- db-50 | owner=Finance | crit=low | env=prod
+- db-41 | owner=Executive Administration | crit=high | env=prod
+- hr-49 | owner=HR | crit=high | env=staging
+- hr-26 | owner=Security | crit=high | env=prod
+- hr-4 | owner=Engineering | crit=low | env=prod
+- web-49 | owner=Finance | crit=low | env=staging
+- finance-14 | owner=IT | crit=high | env=staging
+- finance-46 | owner=Executive Administration | crit=high | env=staging
+- eng-13 | owner=Engineering | crit=low | env=dev
+- hr-16 | owner=Executive Administration | crit=high | env=dev
+- finance-33 | owner=Security | crit=high | env=staging
+- web-5 | owner=HR | crit=high | env=staging
+- compute-3 | owner=Executive Administration | crit=low | env=prod
+- hr-39 | owner=Executive Administration | crit=high | env=dev
+- finance-41 | owner=IT | crit=low | env=dev
+- eng-36 | owner=IT | crit=low | env=staging
+- web-9 | owner=Finance | crit=high | env=prod
+- finance-20 | owner=Engineering | crit=high | env=dev
+- eng-31 | owner=Engineering | crit=high | env=staging
+- compute-10 | owner=HR | crit=low | env=staging
+- web-50 | owner=IT | crit=high | env=staging
+- db-37 | owner=Security | crit=medium | env=dev
+- db-4 | owner=Engineering | crit=low | env=dev
+- db-4 | owner=Finance | crit=high | env=prod
+- db-7 | owner=Executive Administration | crit=high | env=dev
+- finance-16 | owner=Finance | crit=medium | env=prod
+- hr-37 | owner=Finance | crit=high | env=prod
+- db-11 | owner=Executive Administration | crit=medium | env=dev
+- finance-30 | owner=IT | crit=medium | env=staging
+- hr-33 | owner=IT | crit=medium | env=dev
+- db-30 | owner=Finance | crit=low | env=prod
+- compute-28 | owner=Finance | crit=low | env=staging
+- finance-28 | owner=Engineering | crit=high | env=staging
+- compute-44 | owner=Finance | crit=high | env=dev
+- finance-1 | owner=Engineering | crit=high | env=staging
+- web-9 | owner=Executive Administration | crit=low | env=prod
+- compute-3 | owner=Finance | crit=high | env=prod
+- db-23 | owner=Executive Administration | crit=high | env=dev
+- compute-45 | owner=Finance | crit=low | env=staging
+- finance-20 | owner=Finance | crit=high | env=dev
+- compute-4 | owner=Finance | crit=medium | env=prod
+- compute-5 | owner=Finance | crit=medium | env=prod
+- db-10 | owner=HR | crit=medium | env=prod
+- eng-11 | owner=IT | crit=high | env=prod
+- eng-6 | owner=Engineering | crit=low | env=dev
+- finance-6 | owner=IT | crit=low | env=dev
+- eng-22 | owner=Engineering | crit=medium | env=dev
+- compute-14 | owner=Engineering | crit=high | env=prod
+- hr-33 | owner=Engineering | crit=low | env=prod
+- web-31 | owner=Engineering | crit=medium | env=dev
+- db-35 | owner=HR | crit=high | env=dev
+- finance-10 | owner=HR | crit=low | env=staging
+- compute-49 | owner=Executive Administration | crit=medium | env=staging
+- db-47 | owner=Security | crit=medium | env=prod
+- hr-27 | owner=IT | crit=high | env=dev
+- compute-24 | owner=Executive Administration | crit=low | env=staging
+- db-29 | owner=HR | crit=high | env=dev
+- eng-42 | owner=Security | crit=high | env=staging
+- web-32 | owner=Finance | crit=medium | env=staging
+- web-46 | owner=IT | crit=high | env=staging
+- web-16 | owner=IT | crit=low | env=staging
+- compute-21 | owner=HR | crit=low | env=prod
+- eng-21 | owner=Security | crit=low | env=dev
+- eng-29 | owner=Finance | crit=low | env=prod
+- db-6 | owner=Executive Administration | crit=medium | env=staging
+- finance-39 | owner=Executive Administration | crit=high | env=dev
+- hr-38 | owner=Finance | crit=high | env=staging
+- web-12 | owner=IT | crit=low | env=prod
+- eng-24 | owner=HR | crit=low | env=prod
+- web-7 | owner=Executive Administration | crit=low | env=prod
+- finance-15 | owner=Security | crit=high | env=staging
+- web-48 | owner=HR | crit=medium | env=staging
+- compute-15 | owner=Security | crit=medium | env=prod
+- web-9 | owner=Security | crit=high | env=staging
+- compute-7 | owner=Engineering | crit=high | env=dev
+- eng-6 | owner=Finance | crit=medium | env=dev
+- finance-4 | owner=HR | crit=high | env=prod
+
+=== High Priority Review (Prod + Exposed/Critical) [60]: ===
+- eng-24 | owner=Executive Administration | env=prod
+- web-16 | owner=IT | env=prod
+- finance-24 | owner=HR | env=prod
+- web-26 | owner=Finance | env=prod
+- finance-35 | owner=IT | env=prod
+- eng-22 | owner=HR | env=prod
+- finance-40 | owner=Security | env=prod
+- compute-13 | owner=IT | env=prod
+- finance-22 | owner=HR | env=prod
+- compute-34 | owner=Engineering | env=prod
+- hr-25 | owner=Security | env=prod
+- eng-14 | owner=Executive Administration | env=prod
+- web-47 | owner=IT | env=prod
+- web-36 | owner=Finance | env=prod
+- eng-48 | owner=Executive Administration | env=prod
+- web-16 | owner=Finance | env=prod
+- compute-32 | owner=Engineering | env=prod
+- finance-47 | owner=IT | env=prod
+- web-28 | owner=Executive Administration | env=prod
+- hr-26 | owner=Finance | env=prod
+- eng-35 | owner=IT | env=prod
+- hr-30 | owner=Finance | env=prod
+- finance-29 | owner=Finance | env=prod
+- hr-19 | owner=Security | env=prod
+- eng-30 | owner=Finance | env=prod
+- hr-44 | owner=Engineering | env=prod
+- db-46 | owner=Security | env=prod
+- db-50 | owner=Finance | env=prod
+- db-41 | owner=Executive Administration | env=prod
+- hr-26 | owner=Security | env=prod
+- hr-4 | owner=Engineering | env=prod
+- db-38 | owner=Security | env=prod
+- compute-3 | owner=Executive Administration | env=prod
+- web-9 | owner=Finance | env=prod
+- hr-42 | owner=HR | env=prod
+- db-4 | owner=Finance | env=prod
+- finance-16 | owner=Finance | env=prod
+- hr-37 | owner=Finance | env=prod
+- hr-40 | owner=Finance | env=prod
+- db-30 | owner=Finance | env=prod
+- hr-10 | owner=Security | env=prod
+- web-9 | owner=Executive Administration | env=prod
+- compute-3 | owner=Finance | env=prod
+- compute-4 | owner=Finance | env=prod
+- compute-5 | owner=Finance | env=prod
+- db-10 | owner=HR | env=prod
+- eng-11 | owner=IT | env=prod
+- compute-14 | owner=Engineering | env=prod
+- hr-33 | owner=Engineering | env=prod
+- db-47 | owner=Security | env=prod
+- compute-21 | owner=HR | env=prod
+- eng-29 | owner=Finance | env=prod
+- finance-13 | owner=Finance | env=prod
+- web-42 | owner=Security | env=prod
+- web-12 | owner=IT | env=prod
+- eng-24 | owner=HR | env=prod
+- hr-23 | owner=Engineering | env=prod
+- web-7 | owner=Executive Administration | env=prod
+- compute-15 | owner=Security | env=prod
+- finance-4 | owner=HR | env=prod
+
+=== Top 3 Owner Teams (High Risk Assets): ===
+- Executive Administration: 12
+- Engineering: 11
+- Finance: 9
+
+=== Stale Assets (Not seen in 30+ days) [300]: ===
+- db-3 | 482 days ago
+- db-13 | 134 days ago
+- hr-45 | 236 days ago
+- hr-16 | 216 days ago
+- compute-33 | 357 days ago
+- web-15 | 431 days ago
+- web-15 | 237 days ago
+- compute-9 | 168 days ago
+- compute-31 | 335 days ago
+- eng-24 | 222 days ago
+- eng-34 | 388 days ago
+- eng-8 | 304 days ago
+- web-16 | 197 days ago
+- web-10 | 400 days ago
+- eng-50 | 135 days ago
+- web-10 | 289 days ago
+- finance-24 | 184 days ago
+- web-15 | 492 days ago
+- web-26 | 188 days ago
+- web-33 | 484 days ago
+- finance-24 | 408 days ago
+- eng-16 | 140 days ago
+- finance-35 | 461 days ago
+- db-41 | 143 days ago
+- compute-2 | 445 days ago
+- web-31 | 268 days ago
+- web-12 | 285 days ago
+- finance-14 | 395 days ago
+- eng-28 | 373 days ago
+- db-31 | 202 days ago
+- web-38 | 376 days ago
+- web-19 | 301 days ago
+- compute-30 | 355 days ago
+- db-16 | 248 days ago
+- hr-46 | 144 days ago
+- web-48 | 418 days ago
+- eng-22 | 135 days ago
+- compute-50 | 352 days ago
+- finance-40 | 338 days ago
+- db-17 | 263 days ago
+- eng-10 | 429 days ago
+- eng-33 | 133 days ago
+- web-36 | 168 days ago
+- compute-13 | 163 days ago
+- finance-4 | 219 days ago
+- finance-29 | 411 days ago
+- compute-43 | 490 days ago
+- finance-22 | 403 days ago
+- compute-28 | 442 days ago
+- web-39 | 240 days ago
+- finance-42 | 263 days ago
+- finance-37 | 230 days ago
+- finance-41 | 210 days ago
+- compute-12 | 175 days ago
+- eng-15 | 262 days ago
+- compute-46 | 287 days ago
+- eng-21 | 250 days ago
+- finance-39 | 257 days ago
+- hr-11 | 349 days ago
+- finance-30 | 170 days ago
+- eng-29 | 326 days ago
+- compute-14 | 191 days ago
+- compute-15 | 497 days ago
+- finance-38 | 318 days ago
+- eng-32 | 312 days ago
+- hr-39 | 234 days ago
+- compute-34 | 294 days ago
+- hr-33 | 311 days ago
+- web-47 | 422 days ago
+- finance-18 | 317 days ago
+- hr-25 | 159 days ago
+- eng-14 | 161 days ago
+- finance-46 | 305 days ago
+- web-47 | 254 days ago
+- db-12 | 274 days ago
+- web-36 | 485 days ago
+- hr-21 | 428 days ago
+- web-35 | 266 days ago
+- eng-48 | 300 days ago
+- eng-25 | 431 days ago
+- eng-17 | 276 days ago
+- web-16 | 429 days ago
+- compute-47 | 241 days ago
+- hr-4 | 214 days ago
+- compute-32 | 316 days ago
+- eng-7 | 152 days ago
+- finance-47 | 474 days ago
+- hr-1 | 429 days ago
+- web-28 | 359 days ago
+- finance-14 | 354 days ago
+- finance-25 | 358 days ago
+- compute-36 | 423 days ago
+- hr-11 | 390 days ago
+- hr-46 | 300 days ago
+- web-26 | 264 days ago
+- hr-26 | 232 days ago
+- db-13 | 182 days ago
+- hr-18 | 183 days ago
+- web-35 | 434 days ago
+- eng-35 | 258 days ago
+- web-2 | 411 days ago
+- hr-12 | 394 days ago
+- finance-48 | 257 days ago
+- eng-15 | 388 days ago
+- db-2 | 468 days ago
+- eng-34 | 407 days ago
+- db-34 | 437 days ago
+- hr-30 | 444 days ago
+- hr-34 | 321 days ago
+- finance-3 | 372 days ago
+- compute-24 | 320 days ago
+- eng-28 | 476 days ago
+- web-16 | 475 days ago
+- web-28 | 455 days ago
+- db-23 | 294 days ago
+- hr-34 | 276 days ago
+- finance-29 | 291 days ago
+- hr-19 | 214 days ago
+- eng-7 | 434 days ago
+- eng-30 | 489 days ago
+- compute-43 | 363 days ago
+- hr-44 | 441 days ago
+- web-1 | 221 days ago
+- finance-37 | 155 days ago
+- db-41 | 371 days ago
+- eng-48 | 279 days ago
+- db-46 | 382 days ago
+- hr-14 | 366 days ago
+- eng-50 | 166 days ago
+- finance-1 | 176 days ago
+- web-25 | 441 days ago
+- web-23 | 208 days ago
+- db-50 | 434 days ago
+- db-41 | 232 days ago
+- web-50 | 384 days ago
+- web-20 | 254 days ago
+- db-6 | 293 days ago
+- compute-4 | 333 days ago
+- hr-49 | 453 days ago
+- hr-39 | 143 days ago
+- compute-15 | 225 days ago
+- compute-50 | 432 days ago
+- hr-26 | 193 days ago
+- hr-4 | 489 days ago
+- web-49 | 266 days ago
+- eng-46 | 266 days ago
+- finance-14 | 177 days ago
+- finance-46 | 327 days ago
+- eng-13 | 244 days ago
+- hr-16 | 398 days ago
+- finance-33 | 147 days ago
+- db-38 | 491 days ago
+- web-5 | 206 days ago
+- compute-3 | 226 days ago
+- hr-39 | 190 days ago
+- finance-41 | 378 days ago
+- compute-2 | 408 days ago
+- web-12 | 238 days ago
+- eng-30 | 383 days ago
+- eng-36 | 468 days ago
+- web-9 | 417 days ago
+- eng-1 | 191 days ago
+- db-16 | 168 days ago
+- finance-20 | 493 days ago
+- finance-4 | 466 days ago
+- compute-47 | 206 days ago
+- eng-30 | 242 days ago
+- hr-24 | 392 days ago
+- eng-6 | 365 days ago
+- hr-42 | 365 days ago
+- hr-17 | 154 days ago
+- eng-31 | 340 days ago
+- compute-31 | 162 days ago
+- compute-26 | 246 days ago
+- compute-10 | 445 days ago
+- hr-11 | 279 days ago
+- db-12 | 305 days ago
+- db-24 | 221 days ago
+- web-50 | 389 days ago
+- db-37 | 485 days ago
+- db-4 | 148 days ago
+- finance-40 | 186 days ago
+- db-4 | 481 days ago
+- db-10 | 172 days ago
+- compute-48 | 435 days ago
+- db-7 | 149 days ago
+- hr-25 | 161 days ago
+- eng-28 | 349 days ago
+- finance-16 | 242 days ago
+- hr-37 | 218 days ago
+- finance-30 | 446 days ago
+- db-11 | 335 days ago
+- hr-40 | 341 days ago
+- finance-5 | 342 days ago
+- compute-22 | 236 days ago
+- finance-49 | 336 days ago
+- finance-30 | 174 days ago
+- db-34 | 410 days ago
+- hr-33 | 370 days ago
+- web-28 | 258 days ago
+- eng-31 | 430 days ago
+- hr-44 | 360 days ago
+- web-22 | 489 days ago
+- db-30 | 185 days ago
+- compute-28 | 489 days ago
+- finance-28 | 174 days ago
+- compute-44 | 205 days ago
+- hr-10 | 192 days ago
+- eng-5 | 315 days ago
+- finance-21 | 231 days ago
+- finance-8 | 137 days ago
+- finance-1 | 345 days ago
+- web-9 | 415 days ago
+- web-20 | 416 days ago
+- finance-29 | 294 days ago
+- compute-3 | 425 days ago
+- finance-18 | 375 days ago
+- db-23 | 394 days ago
+- web-23 | 252 days ago
+- compute-45 | 308 days ago
+- finance-20 | 358 days ago
+- compute-18 | 366 days ago
+- web-4 | 281 days ago
+- compute-4 | 364 days ago
+- compute-5 | 160 days ago
+- hr-22 | 190 days ago
+- db-10 | 382 days ago
+- db-39 | 193 days ago
+- eng-11 | 459 days ago
+- compute-36 | 483 days ago
+- db-43 | 275 days ago
+- eng-6 | 287 days ago
+- finance-14 | 359 days ago
+- finance-6 | 332 days ago
+- eng-22 | 423 days ago
+- eng-8 | 234 days ago
+- compute-14 | 403 days ago
+- hr-33 | 468 days ago
+- db-15 | 197 days ago
+- web-31 | 361 days ago
+- db-35 | 249 days ago
+- finance-10 | 463 days ago
+- finance-20 | 250 days ago
+- compute-49 | 360 days ago
+- finance-45 | 404 days ago
+- eng-8 | 292 days ago
+- eng-49 | 423 days ago
+- db-47 | 248 days ago
+- finance-48 | 458 days ago
+- web-42 | 408 days ago
+- eng-19 | 164 days ago
+- hr-27 | 380 days ago
+- db-29 | 419 days ago
+- hr-28 | 452 days ago
+- compute-24 | 376 days ago
+- db-29 | 222 days ago
+- web-33 | 400 days ago
+- finance-37 | 495 days ago
+- db-4 | 152 days ago
+- eng-42 | 365 days ago
+- compute-29 | 443 days ago
+- web-32 | 211 days ago
+- web-46 | 353 days ago
+- hr-26 | 263 days ago
+- web-16 | 409 days ago
+- hr-27 | 444 days ago
+- compute-21 | 392 days ago
+- eng-21 | 463 days ago
+- web-48 | 370 days ago
+- hr-49 | 252 days ago
+- eng-29 | 429 days ago
+- db-6 | 353 days ago
+- finance-13 | 173 days ago
+- db-30 | 296 days ago
+- finance-39 | 272 days ago
+- hr-38 | 149 days ago
+- web-42 | 203 days ago
+- web-29 | 141 days ago
+- compute-24 | 198 days ago
+- web-12 | 149 days ago
+- db-42 | 224 days ago
+- eng-24 | 435 days ago
+- hr-23 | 187 days ago
+- web-7 | 337 days ago
+- db-19 | 286 days ago
+- hr-5 | 177 days ago
+- db-46 | 162 days ago
+- finance-15 | 289 days ago
+- web-48 | 256 days ago
+- hr-48 | 155 days ago
+- compute-16 | 375 days ago
+- compute-15 | 278 days ago
+- hr-4 | 321 days ago
+- db-23 | 282 days ago
+- web-9 | 133 days ago
+- compute-7 | 163 days ago
+- finance-15 | 146 days ago
+- finance-40 | 301 days ago
+- eng-6 | 175 days ago
+- finance-4 | 175 days ago
